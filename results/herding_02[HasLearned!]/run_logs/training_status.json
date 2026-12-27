@@ -1,0 +1,68 @@
+{
+    "spawn_distance": {
+        "lesson_num": 1
+    },
+    "Herding": {
+        "checkpoints": [
+            {
+                "steps": 699822,
+                "file_path": "results\\herding_02\\Herding\\Herding-699822.onnx",
+                "reward": 0.10588616132736206,
+                "creation_time": 1798405968.9740953,
+                "auxillary_file_paths": [
+                    "results\\herding_02\\Herding\\Herding-699822.pt"
+                ]
+            },
+            {
+                "steps": 799978,
+                "file_path": "results\\herding_02\\Herding\\Herding-799978.onnx",
+                "reward": 2.0298211773236594,
+                "creation_time": 1798406147.384879,
+                "auxillary_file_paths": [
+                    "results\\herding_02\\Herding\\Herding-799978.pt"
+                ]
+            },
+            {
+                "steps": 899263,
+                "file_path": "results\\herding_02\\Herding\\Herding-899263.onnx",
+                "reward": 1.510719723171658,
+                "creation_time": 1798406325.950205,
+                "auxillary_file_paths": [
+                    "results\\herding_02\\Herding\\Herding-899263.pt"
+                ]
+            },
+            {
+                "steps": 999064,
+                "file_path": "results\\herding_02\\Herding\\Herding-999064.onnx",
+                "reward": null,
+                "creation_time": 1798406509.5854251,
+                "auxillary_file_paths": [
+                    "results\\herding_02\\Herding\\Herding-999064.pt"
+                ]
+            },
+            {
+                "steps": 1000064,
+                "file_path": "results\\herding_02\\Herding\\Herding-1000064.onnx",
+                "reward": 2.5381174087524414,
+                "creation_time": 1798406512.9462917,
+                "auxillary_file_paths": [
+                    "results\\herding_02\\Herding\\Herding-1000064.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000064,
+            "file_path": "results\\herding_02\\Herding.onnx",
+            "reward": 2.5381174087524414,
+            "creation_time": 1798406512.9462917,
+            "auxillary_file_paths": [
+                "results\\herding_02\\Herding\\Herding-1000064.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

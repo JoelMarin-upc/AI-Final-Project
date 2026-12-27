@@ -76,6 +76,25 @@ public class Sheep : MonoBehaviour
         allowBackwards = canBackUp;
     }
 
+    // Used by HerdingAgent to restart an episode
+    public void ResetTo(Vector3 position, Quaternion rotation)
+    {
+        state = State.Idle;
+        stateTime = 0f;
+        speed = 0f;
+        turnSide = 0f;
+        SetIntent(Vector3.zero, 0f, false);
+
+        body.position = position;
+        body.rotation = rotation;
+        transform.SetPositionAndRotation(position, rotation);
+        body.linearVelocity = Vector3.zero;
+        body.angularVelocity = Vector3.zero;
+
+        sitDelay = Random.Range(idleTimeBeforeSitting.x, idleTimeBeforeSitting.y);
+        HoldStandingPose();
+    }
+
     void FixedUpdate()
     {
         bool resting = state is State.SittingDown or State.Sitting or State.StandingUp;
@@ -118,10 +137,10 @@ public class Sheep : MonoBehaviour
         switch (state)
         {
             case State.SittingDown:
-                if (stateTime >= sitDownDuration) 
-                { 
-                    state = State.Sitting; 
-                    stateTime = 0f; 
+                if (stateTime >= sitDownDuration)
+                {
+                    state = State.Sitting;
+                    stateTime = 0f;
                 }
                 return;
 

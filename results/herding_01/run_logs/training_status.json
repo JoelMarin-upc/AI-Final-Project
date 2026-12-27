@@ -1,0 +1,68 @@
+{
+    "spawn_distance": {
+        "lesson_num": 2
+    },
+    "Herding": {
+        "checkpoints": [
+            {
+                "steps": 2099262,
+                "file_path": "results\\herding_01\\Herding\\Herding-2099262.onnx",
+                "reward": -0.004154559888411314,
+                "creation_time": 1798402806.3900652,
+                "auxillary_file_paths": [
+                    "results\\herding_01\\Herding\\Herding-2099262.pt"
+                ]
+            },
+            {
+                "steps": 2199262,
+                "file_path": "results\\herding_01\\Herding\\Herding-2199262.onnx",
+                "reward": -0.002872717333957553,
+                "creation_time": 1798403008.8726673,
+                "auxillary_file_paths": [
+                    "results\\herding_01\\Herding\\Herding-2199262.pt"
+                ]
+            },
+            {
+                "steps": 2299262,
+                "file_path": "results\\herding_01\\Herding\\Herding-2299262.onnx",
+                "reward": -0.000776115372510893,
+                "creation_time": 1798403185.167516,
+                "auxillary_file_paths": [
+                    "results\\herding_01\\Herding\\Herding-2299262.pt"
+                ]
+            },
+            {
+                "steps": 2399262,
+                "file_path": "results\\herding_01\\Herding\\Herding-2399262.onnx",
+                "reward": -0.016334635904058814,
+                "creation_time": 1798403360.8846712,
+                "auxillary_file_paths": [
+                    "results\\herding_01\\Herding\\Herding-2399262.pt"
+                ]
+            },
+            {
+                "steps": 2427262,
+                "file_path": "results\\herding_01\\Herding\\Herding-2427262.onnx",
+                "reward": -0.011249450927910706,
+                "creation_time": 1798403487.6381023,
+                "auxillary_file_paths": [
+                    "results\\herding_01\\Herding\\Herding-2427262.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2427262,
+            "file_path": "results\\herding_01\\Herding.onnx",
+            "reward": -0.011249450927910706,
+            "creation_time": 1798403487.6381023,
+            "auxillary_file_paths": [
+                "results\\herding_01\\Herding\\Herding-2427262.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

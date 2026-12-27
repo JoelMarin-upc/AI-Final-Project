@@ -46,8 +46,18 @@ public class FlockingBehaviour : MonoBehaviour
 
     static Vector3 Flat(Vector3 v) => new(v.x, 0f, v.z);
 
-    void Start()
+    public IReadOnlyList<Sheep> Flock => flock;
+    bool spawned;
+
+    void Start() => EnsureSpawned();
+
+    public void ResetWaypoints() => nextWaypointIndex = 0;
+
+    public void EnsureSpawned()
     {
+        if (spawned) return;
+        spawned = true;
+
         for (int i = 0; i < unitCount; i++)
         {
             if (!TryFindSpawn(out var position))
